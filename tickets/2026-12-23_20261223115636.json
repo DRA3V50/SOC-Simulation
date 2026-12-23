@@ -1,0 +1,7 @@
+{
+  "ticket_id": "SOC-INC20261223-8636",
+  "created": "2026-12-23T11:56:36.043317-05:00",
+  "severity": "medium",
+  "system": "HOST-70",
+  "event": "Simulated SOC event (medium)"
+}
