@@ -1,0 +1,8 @@
+{
+  "alert_id": "ALERT-20261225-8441",
+  "ticket_id": "SOC-INC20261225-2489",
+  "severity": "low",
+  "event": "Simulated SOC event (low)",
+  "timestamp": "2026-12-25T11:56:30.123018-05:00",
+  "system": "HOST-66"
+}
