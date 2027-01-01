@@ -1,6 +1,6 @@
 # 🛡️ SOC-Analytics-Dashboard
 
-![XP Badge](https://img.shields.io/badge/XP:3998%20🔴:220%20🟠:278%20🟢:204-blue)
+![XP Badge](https://img.shields.io/badge/XP:4008%20🔴:221%20🟠:278%20🟢:204-blue)
 
 ---
 
@@ -27,18 +27,18 @@ It helps blue teams **analyze trends, prioritize incidents, and monitor high-ris
 
 ## 📊 Dashboard Overview
 
-<img src="charts/severity_chart.svg?20261231123703" width="320" />
-<table><tr><td valign='top'><b>Severity Overview</b><br><table border='1' cellpadding='5' cellspacing='0'><tr><th>Severity</th><th>Count</th><th>% of Total</th></tr><tr><td>🔴 High</td><td style='color:red; font-weight:bold;'>220</td><td>31%</td></tr><tr><td>🟠 Medium</td><td style='color:orange; font-weight:bold;'>278</td><td>40%</td></tr><tr><td>🟢 Low</td><td style='color:green; font-weight:bold;'>204</td><td>29%</td></tr></table></td><td valign='top'><b>Top 5 Hosts 🖥️</b><br><table border='1' cellpadding='5' cellspacing='0'><tr><th>Host</th><th>Count</th></tr><tr><td>HOST-86</td><td style='color:black; font-weight:bold;'>13</td></tr><tr><td>HOST-29</td><td style='color:black; font-weight:bold;'>13</td></tr><tr><td>HOST-30</td><td style='color:black; font-weight:bold;'>12</td></tr><tr><td>HOST-31</td><td style='color:black; font-weight:bold;'>12</td></tr><tr><td>HOST-56</td><td style='color:black; font-weight:bold;'>12</td></tr></table></td><td valign='top'><b>Alert Velocity ⏱️</b><br><table border='1' cellpadding='5' cellspacing='0'><tr><th>Window</th><th>Alerts</th></tr><tr><td>Last 24 Hours</td><td>2</td></tr><tr><td>All Time</td><td>702</td></tr></table></td></tr></table>
+<img src="charts/severity_chart.svg?20261231211855" width="320" />
+<table><tr><td valign='top'><b>Severity Overview</b><br><table border='1' cellpadding='5' cellspacing='0'><tr><th>Severity</th><th>Count</th><th>% of Total</th></tr><tr><td>🔴 High</td><td style='color:red; font-weight:bold;'>221</td><td>31%</td></tr><tr><td>🟠 Medium</td><td style='color:orange; font-weight:bold;'>278</td><td>40%</td></tr><tr><td>🟢 Low</td><td style='color:green; font-weight:bold;'>204</td><td>29%</td></tr></table></td><td valign='top'><b>Top 5 Hosts 🖥️</b><br><table border='1' cellpadding='5' cellspacing='0'><tr><th>Host</th><th>Count</th></tr><tr><td>HOST-86</td><td style='color:black; font-weight:bold;'>13</td></tr><tr><td>HOST-29</td><td style='color:black; font-weight:bold;'>13</td></tr><tr><td>HOST-30</td><td style='color:black; font-weight:bold;'>12</td></tr><tr><td>HOST-31</td><td style='color:black; font-weight:bold;'>12</td></tr><tr><td>HOST-56</td><td style='color:black; font-weight:bold;'>12</td></tr></table></td><td valign='top'><b>Alert Velocity ⏱️</b><br><table border='1' cellpadding='5' cellspacing='0'><tr><th>Window</th><th>Alerts</th></tr><tr><td>Last 24 Hours</td><td>2</td></tr><tr><td>All Time</td><td>703</td></tr></table></td></tr></table>
 
 ## 🎟️ Recent Alerts
 
 | Date | Ticket | Alert | Severity | Event |
 |------|--------|-------|---------|-------|
+| 2026-12-31_20261231211855 | SOC-INC20261231-7813 | ALERT-20261231-3912 | 🔴 High | Simulated SOC event (high) |
 | 2026-12-31_20261231123703 | SOC-INC20261231-6351 | ALERT-20261231-1867 | 🔴 High | Simulated SOC event (high) |
 | 2026-12-30_20261230210220 | SOC-INC20261230-5499 | ALERT-20261230-8380 | 🟠 Medium | Simulated SOC event (medium) |
 | 2026-12-30_20261230122315 | SOC-INC20261230-2660 | ALERT-20261230-4887 | 🔴 High | Simulated SOC event (high) |
 | 2026-12-29_20261229211955 | SOC-INC20261229-5998 | ALERT-20261229-4181 | 🔴 High | Simulated SOC event (high) |
-| 2026-12-29_20261229123746 | SOC-INC20261229-8121 | ALERT-20261229-6504 | 🔴 High | Simulated SOC event (high) |
 
 ## 🧰 Detection Rules
 
